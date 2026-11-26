@@ -1,6 +1,6 @@
 cask "device-mcp" do
-  version "1.7.0,10700"
-  sha256 "5a3d01a2971f72b72e468f28e6a1ab3067e3c7948123d47a70c7137c2b3ed76d"
+  version "1.8.0,10800"
+  sha256 "0e7c1e287921871403b74eafb2703a07c96361fb4374e9e1890cef59822bce2d"
 
   url "https://assets.proxyman.com/devicemcp/production/#{version.csv.first}/#{version.csv.second}/DeviceMCP_#{version.csv.first}_#{version.csv.second}.dmg"
   name "Device MCP"
